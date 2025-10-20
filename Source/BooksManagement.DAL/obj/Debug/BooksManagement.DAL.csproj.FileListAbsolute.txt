@@ -1,0 +1,6 @@
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\BooksManagement.DAL\bin\Debug\BooksManagement.DAL.dll
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\BooksManagement.DAL\bin\Debug\BooksManagement.DAL.pdb
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\BooksManagement.DAL\obj\Debug\BooksManagement.DAL.csproj.AssemblyReference.cache
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\BooksManagement.DAL\obj\Debug\BooksManagement.DAL.csproj.CoreCompileInputs.cache
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\BooksManagement.DAL\obj\Debug\BooksManagement.DAL.dll
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\BooksManagement.DAL\obj\Debug\BooksManagement.DAL.pdb

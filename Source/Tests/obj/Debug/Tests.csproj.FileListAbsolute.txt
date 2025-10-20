@@ -1,0 +1,14 @@
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\Tests\bin\Debug\Tests.exe.config
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\Tests\bin\Debug\Tests.exe
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\Tests\bin\Debug\Tests.pdb
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\Tests\bin\Debug\BooksManagement.BLL.dll
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\Tests\bin\Debug\BooksManagement.Models.dll
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\Tests\bin\Debug\BooksManagement.DAL.dll
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\Tests\bin\Debug\BooksManagement.BLL.pdb
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\Tests\bin\Debug\BooksManagement.Models.pdb
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\Tests\bin\Debug\BooksManagement.DAL.pdb
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\Tests\obj\Debug\Tests.csproj.AssemblyReference.cache
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\Tests\obj\Debug\Tests.csproj.CoreCompileInputs.cache
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\Tests\obj\Debug\Tests.csproj.CopyComplete
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\Tests\obj\Debug\Tests.exe
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\Tests\obj\Debug\Tests.pdb

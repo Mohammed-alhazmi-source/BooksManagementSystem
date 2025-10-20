@@ -1,0 +1,11 @@
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\BooksManagement.BLL\bin\Debug\BooksManagement.BLL.dll
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\BooksManagement.BLL\bin\Debug\BooksManagement.BLL.pdb
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\BooksManagement.BLL\obj\Debug\BooksManagement.BLL.csproj.AssemblyReference.cache
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\BooksManagement.BLL\obj\Debug\BooksManagement.BLL.csproj.CoreCompileInputs.cache
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\BooksManagement.BLL\obj\Debug\BooksManagement.BLL.dll
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\BooksManagement.BLL\obj\Debug\BooksManagement.BLL.pdb
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\BooksManagement.BLL\bin\Debug\BooksManagement.DAL.dll
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\BooksManagement.BLL\bin\Debug\BooksManagement.Models.dll
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\BooksManagement.BLL\bin\Debug\BooksManagement.DAL.pdb
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\BooksManagement.BLL\bin\Debug\BooksManagement.Models.pdb
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\BooksManagement.BLL\obj\Debug\BooksManagement.BLL.csproj.CopyComplete

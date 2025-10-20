@@ -1,0 +1,6 @@
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\BooksManagement.Models\bin\Debug\BooksManagement.Models.dll
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\BooksManagement.Models\bin\Debug\BooksManagement.Models.pdb
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\BooksManagement.Models\obj\Debug\BooksManagement.Models.csproj.AssemblyReference.cache
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\BooksManagement.Models\obj\Debug\BooksManagement.Models.csproj.CoreCompileInputs.cache
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\BooksManagement.Models\obj\Debug\BooksManagement.Models.dll
+E:\Profil_Projects\BooksManagementSystem\BooksManagementSystem\BooksManagement.Models\obj\Debug\BooksManagement.Models.pdb
